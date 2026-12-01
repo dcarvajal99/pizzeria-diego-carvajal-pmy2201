@@ -1,0 +1,15 @@
+# Solo se publica la entrega: el proyecto, las capturas y el informe.
+# Los documentos del curso (guía, instrucciones y pauta) y el ZIP quedan fuera.
+/*
+!/.gitignore
+!/PizzeriaApp/
+!/capturas/
+!/Diego_Carvajal_PMY2201_Semana6.docx
+
+# Archivos de compilación de cada módulo (en este equipo son enlaces al disco externo)
+build
+.gradle
+.kotlin
+.idea
+local.properties
+.DS_Store
